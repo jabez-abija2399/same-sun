@@ -1,0 +1,10 @@
+{
+  // Same Sun: Next.js site plus managed Postgres
+  "name": "same-sun",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npx @aws-amplifygen3/adapter-nextjs",
+    "output_directory": ".amplify"
+  },
+  "backend": {}
+}
